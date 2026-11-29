@@ -82,4 +82,4 @@ Any keys you omit use the server-translated strings from your language file. The
 
 ## Contributing a translation
 
-If you have translated Pure Comments into another language, contributions are welcome. Open a pull request on the [Pure Comments repository](https://github.com/kevquirk/purecomments) adding your `lang/{code}.php` file.
+If you have translated Pure Comments into another language, or want to update an existing translation for a new release, contributions are welcome. See [Contributing Translations](/contributing-translations/) for instructions on how to diff `lang/en.php` on GitHub and submit a pull request.

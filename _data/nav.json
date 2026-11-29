@@ -43,6 +43,10 @@
             {
                 "label": "Working with translations",
                 "slug": "working-with-translations"
+            },
+            {
+                "label": "Contributing translations",
+                "slug": "contributing-translations"
             }
         ]
     }
