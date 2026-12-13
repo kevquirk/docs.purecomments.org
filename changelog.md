@@ -6,6 +6,11 @@ layout: doc.njk
 tags: docs
 permalink: /changelog/
 ---
+## 1.8.7 - 13 December 2026
+
+### Fixed
+- Pruned expired IP hash entries across the entire `submit-rate-limit.json` store in `register_submit_attempt()` rather than only for the current IP, preventing unbounded file growth and avoiding retaining IP hashes past the 10-minute rate-limit window. Thanks to [Zjawa](https://zjawa.info) for reporting.
+
 ## 1.8.6 - 06 November 2026
 
 ### Fixed
