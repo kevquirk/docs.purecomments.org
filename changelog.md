@@ -8,6 +8,9 @@ permalink: /changelog/
 ---
 ## Unreleased
 
+### Changed
+- Updated Romanian (`ro.php`) translations. Thanks to [@ThinkRoot99](https://github.com/ThinkRoot99) for [PR #13](https://github.com/kevquirk/purecomments/pull/13).
+
 ### Fixed
 Thanks to [Zjawa](https://zjawa.info) for reporting the following issues:
 - Escaped `json_encode(...)` output inside `onclick` and `onsubmit` confirmation attributes in `includes/render.php` and `updates.php` so deletion, update, and backup confirmation dialogues display properly instead of submitting immediately.
