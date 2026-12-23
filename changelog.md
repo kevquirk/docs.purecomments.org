@@ -15,6 +15,9 @@ permalink: /changelog/
 Thanks to [Zjawa](https://zjawa.info) for reporting the following issues:
 - Escaped `json_encode(...)` output inside `onclick` and `onsubmit` confirmation attributes in `includes/render.php` and `updates.php` so deletion, update, and backup confirmation dialogues display properly instead of submitting immediately.
 - Added `pc_get_client_ip()` in `includes/url.php` and updated `includes/admin_auth.php` and `api/index.php` so `CF-Connecting-IP` is used for login and comment rate limiting when `REMOTE_ADDR` belongs to Cloudflare's published edge proxy ranges, preventing shared Cloudflare edge IPs from blocking other visitors.
+- Updated `public/embed.js` so `data-autoload` checks `entries.some(...)` rather than only `entries[0]`, preventing batched `IntersectionObserver` callbacks from leaving comments unloaded.
+- Moved `register_submit_attempt()` before the honeypot and spam-challenge check in `api/index.php` so failed spam-challenge attempts count towards the comment submission rate limit.
+- Added scalar type validation for comment submission JSON fields in `api/index.php`, returning HTTP 422 instead of casting arrays to `"Array"` and logging a PHP warning.
 
 ## 1.8.7 - 13 December 2026
 
