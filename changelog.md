@@ -6,7 +6,7 @@ layout: doc.njk
 tags: docs
 permalink: /changelog/
 ---
-## Unreleased
+## 1.8.8 - 24 December 2026
 
 ### Changed
 - Updated Romanian (`ro.php`) translations. Thanks to [@ThinkRoot99](https://github.com/ThinkRoot99) for [PR #13](https://github.com/kevquirk/purecomments/pull/13).
