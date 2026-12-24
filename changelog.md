@@ -18,6 +18,7 @@ Thanks to [Zjawa](https://zjawa.info) for reporting the following issues:
 - Updated `public/embed.js` so `data-autoload` checks `entries.some(...)` rather than only `entries[0]`, preventing batched `IntersectionObserver` callbacks from leaving comments unloaded.
 - Moved `register_submit_attempt()` before the honeypot and spam-challenge check in `api/index.php` so failed spam-challenge attempts count towards the comment submission rate limit.
 - Added scalar type validation for comment submission JSON fields in `api/index.php`, returning HTTP 422 instead of casting arrays to `"Array"` and logging a PHP warning.
+- Updated `public/embed.js` to disable the submit button while a comment is being sent and to avoid retrying `POST` requests on the fallback URL after a network error, preventing duplicate comment submissions. Thanks to [@wujekhejter](https://github.com/wujekhejter) for reporting [issue #14](https://github.com/kevquirk/purecomments/issues/14).
 
 ## 1.8.7 - 13 December 2026
 
