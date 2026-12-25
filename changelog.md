@@ -6,11 +6,15 @@ layout: doc.njk
 tags: docs
 permalink: /changelog/
 ---
+## Unreleased
+
+### Changed
+- Added Polish (`pl.php`) translation. Thanks to [@wujekhejter](https://github.com/wujekhejter) for [issue #15](https://github.com/kevquirk/purecomments/issues/15).
+
 ## 1.8.8 - 24 December 2026
 
 ### Changed
 - Updated Romanian (`ro.php`) translations. Thanks to [@ThinkRoot99](https://github.com/ThinkRoot99) for [PR #13](https://github.com/kevquirk/purecomments/pull/13).
-- Added Polish (`pl.php`) translation. Thanks to [@wujekhejter](https://github.com/wujekhejter) for [issue #15](https://github.com/kevquirk/purecomments/issues/15).
 
 ### Fixed
 Thanks to [Zjawa](https://zjawa.info) for reporting the following issues:
